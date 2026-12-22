@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+		'point = point.point_publisher:main',
         ],
     },
 )
